@@ -21,9 +21,9 @@ I am serving as the student leader of the ACM-ICPC Lab for the 2024-2025 academi
 
 You can reach me via QQ: 335539025 or email: `gxin.sun@mail.sdu.edu.cn` or `gx.sun.cs@gmail.com`.
 <span>
-<img src="https://github-readme-stats.vercel.app/api?username=Dregen-Yor&show_icons=true&theme=radical" width="51%"  />
+<img src="https://github-readme-stats-eight-theta.vercel.app/api?username=Dregen-Yor&show_icons=true&theme=material-palenight&include_all_commits=true&count_private=true" width="51%"  />
 <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVQImWP4////fwAJ+wP9CNHoHgAAAABJRU5ErkJggg==" width="3.5%"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Dregen-Yor&hide=VHDL&layout=compact" width="42.62%" />
+<!-- <img src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=Dregen-Yor&hide=VHDL,verilog,v&layout=compact&theme=material-palenight&include_all_commits=true&count_private=true" width="42.62%" /> -->
 
 </span>
 
