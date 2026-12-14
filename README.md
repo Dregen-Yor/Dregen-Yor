@@ -3,13 +3,10 @@
 <p align="center">
   <a href="https://www.sunupdate.icu/about">About me</a> &nbsp; · &nbsp;
   <a href="https://www.sunupdate.icu/">Blog</a> &nbsp; · &nbsp;
-  <a href="mailto:gxin.sun@mail.sdu.edu.cn">Email</a> &nbsp; · &nbsp;
-  <code>Arch Linux</code>
+  <a href="mailto:gxin.sun@mail.sdu.edu.cn">Email</a>
 </p>
 
 Hi, I’m **Gengxin Sun (孙更欣)**. I study Computer Science and Technology at Taishan College, Shandong University. My interests include reinforcement learning for AI agents, deep learning, and embodied AI.
-
-I’d love to [compare notes](mailto:gx.sun.cs@gmail.com) with researchers and engineers interested in collaborating across academia and industry.
 
 [![Gold Medal · 2026 ICPC Asia Shanghai Regional Contest · 光陨之秋](assets/shanghai.svg)](https://cpcfinder.com/contest/84)
 
@@ -29,8 +26,6 @@ I was the student lead of Shandong University’s ACM-ICPC Lab in 2024–25. My 
 | --- | --- | --- |
 | 2026 | 51st ICPC Asia Shanghai Regional | 🥇 **Gold** |
 | 2025 | Shandong Provincial Collegiate Programming Contest | 🥇 Gold (8th) |
-| 2024 | 49th ICPC Asia Hangzhou Regional | 🥉 Bronze |
-| 2022 | National Olympiad in Informatics in Provinces (NOIP) | First Prize |
 
 ### `~/` GitHub stats
 
@@ -51,4 +46,4 @@ I use Arch Linux as my daily driver.
 
 ---
 
-[gxin.sun@mail.sdu.edu.cn](mailto:gxin.sun@mail.sdu.edu.cn) &nbsp; · &nbsp; [gx.sun.cs@gmail.com](mailto:gx.sun.cs@gmail.com) &nbsp; · &nbsp; QQ `335539025`
+[gxin.sun@mail.sdu.edu.cn](mailto:gxin.sun@mail.sdu.edu.cn) &nbsp; · &nbsp; QQ `335539025`
