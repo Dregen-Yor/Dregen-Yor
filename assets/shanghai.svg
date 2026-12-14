@@ -13,7 +13,7 @@
   <circle cx="51" cy="56" r="23" fill="#785126"/>
   <circle cx="51" cy="56" r="19" fill="url(#gold)"/>
   <path d="M51 42L55 51L65 52L57 60L59 69L51 64L43 69L45 60L37 52L47 51Z" fill="#95602b"/>
-  <g font-family="Georgia, 'Times New Roman', serif">
+  <g font-family="'Times New Roman', Times, 'Liberation Serif', serif">
     <text x="105" y="60" fill="#ffd699" font-size="34" font-weight="bold">Gold Medal</text>
     <text x="354" y="59" fill="#fff8f1" font-size="30">2026 ICPC Asia Shanghai</text>
   </g>

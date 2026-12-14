@@ -77,8 +77,8 @@ def svg(height, title, body):
      viewBox="0 0 960 {height}" width="960" height="{height}" role="img" aria-labelledby="title">
 <title id="title">{escape(title)}</title>
 <style>
-  text {{ font-family: Menlo, Consolas, monospace; fill: #b3bfd0 }}
-  .value {{ font-family: Georgia, serif; fill: #fffaf2 }}
+  text {{ font-family: "Times New Roman", Times, "Liberation Serif", serif; fill: #b3bfd0 }}
+  .value {{ fill: #fffaf2 }}
   .gold {{ fill: #ffdaa1 }}
   .label {{ fill: #ffdaa1; stroke: #070b12; stroke-width: 4; paint-order: stroke }}
   @media (prefers-reduced-motion: no-preference) {{
@@ -97,7 +97,7 @@ def svg(height, title, body):
 """
 
 
-def text(x, y, value, size=18, style="", anchor="start"):
+def text(x, y, value, size=21, style="", anchor="start"):
     return (f'<text x="{x:g}" y="{y:g}" font-size="{size}" text-anchor="{anchor}" '
             f'class="{style}">{escape(str(value))}</text>\n')
 
@@ -150,7 +150,7 @@ def galaxy(repos, stats, active, year):
         if i < len(labels):
             x, y, path, tx, ty, anchor = labels[i]
             captions += f'<path d="M{x} {y}{path}" stroke="#cdad85" fill="none"/>\n'
-            captions += text(tx, ty, name if len(name) <= 19 else name[:18] + "…", 16, "label", anchor)
+            captions += text(tx, ty, name if len(name) <= 19 else name[:18] + "…", 19, "label", anchor)
             color, glow = "#fff6d6", "amber"
         else:
             r = 47 + 157 * i / len(repos)
@@ -172,12 +172,12 @@ def galaxy(repos, stats, active, year):
 <circle r="{.85 + size / 10:.1f}" fill="#fff"/>
 </g>
 """
-    s += captions + text(39, 49, USER, 28, "value gold")
+    s += captions + text(39, 49, USER, 31, "value gold")
     for i, (label, count) in enumerate(stats):
         x, y = 39 + i % 2 * 179, 115 + i // 2 * 107
-        s += text(x, y, count, 53 if count < 100000 else 39, "value") + text(x, y + 30, label)
-    s += text(40, 302, f"{active} active day{'s' if active != 1 else ''} in {year}", 17, "gold")
-    s += text(911, 302, f"{len(repos)} public repos  /  one star per repo", 15, anchor="end")
+        s += text(x, y, count, 56 if count < 100000 else 39, "value") + text(x, y + 30, label)
+    s += text(40, 302, f"{active} active day{'s' if active != 1 else ''} in {year}", 20, "gold")
+    s += text(911, 302, f"{len(repos)} public repos  /  one star per repo", 19, anchor="end")
     return svg(330, USER + " · " + ", ".join(f"{n} {k}" for k, n in stats), s)
 
 
@@ -192,8 +192,8 @@ def contributions(days):
 </linearGradient>
 </defs>
 """
-    s += text(39, 43, f"{total} contribution{'s' if total != 1 else ''} in the last {len(days)} days", 28, "value")
-    s += text(920, 43, f"{active} active day{'s' if active != 1 else ''}", 18, "gold", "end")
+    s += text(39, 43, f"{total} contribution{'s' if total != 1 else ''} in the last {len(days)} days", 31, "value")
+    s += text(920, 43, f"{active} active day{'s' if active != 1 else ''}", 21, "gold", "end")
     for y in (98, 148, 198):
         s += f'<path d="M48 {y}H912" stroke="#94a5b2" stroke-dasharray="2 5" opacity=".32"/>\n'
 
@@ -214,9 +214,9 @@ def contributions(days):
         if count == peak and peak:
             marks += f'<circle cx="{x:.1f}" cy="{y:.1f}" r="10" fill="#ffcd8d" fill-opacity=".28" class="pulse"/>\n'
         if count and (active <= 8 or count == peak):
-            marks += text(x, y - 15, count, 16, "value", "middle")
+            marks += text(x, y - 15, count, 19, "value", "middle")
         if i in (0, 7, 14, 21, len(days) - 1):
-            marks += text(x, 236, f"{day:%b} {day.day}", 16, anchor="middle")
+            marks += text(x, 236, f"{day:%b} {day.day}", 19, anchor="middle")
     s += f"""<path d="{line}V200H48Z" fill="url(#copper)" opacity=".52"/>
 <path d="{line}" fill="none" stroke="#ffcd8d" stroke-width="2.4"/>
 <path d="{line}" fill="none" stroke="white" stroke-width="3" pathLength="1000"

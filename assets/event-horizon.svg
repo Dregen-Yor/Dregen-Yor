@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="304" viewBox="0 0 960 304" font-family="Menlo,Consolas,monospace" role="img" aria-label="Gengxin Sun · Dregen-Yor · Shandong University">
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="304" viewBox="0 0 960 304" font-family="'Times New Roman', Times, 'Liberation Serif', serif" role="img" aria-label="Gengxin Sun · Dregen-Yor · Shandong University">
   <defs>
     <radialGradient id="h">
       <stop stop-color="#fa6f30"/>
@@ -316,7 +316,7 @@
     <ellipse cx="0" cy="0" rx="54" ry="44" fill="url(#corona)" opacity="0.62"/>
     <path d="M0 -21L1 -2L33 0L1 2L0 21L-1 2L-33 0L-1 -2Z" fill="#fffadc"/>
   </g>
-  <text x="45" y="75" fill="#edb678" font-size="20">~/Dregen-Yor</text>
-  <text x="41" y="158" fill="#fff6ee" font-size="75" font-family="Georgia,serif" letter-spacing="-2">Gengxin Sun</text>
-  <text x="46" y="211" fill="#e6d1bd" font-size="22">Shandong University</text>
+  <text x="45" y="75" fill="#edb678" font-size="24">~/Dregen-Yor</text>
+  <text x="41" y="158" fill="#fff6ee" font-size="78">Gengxin Sun</text>
+  <text x="46" y="211" fill="#e6d1bd" font-size="27">Shandong University</text>
 </svg>
