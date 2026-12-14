@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="98" viewBox="0 0 960 98" font-family="Menlo,Consolas,monospace" role="img" aria-label="Gold Medal · 2026 ICPC Asia Shanghai Regional">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .a, .b, .c { animation: glint 3.8s ease-in-out infinite alternate; }
+      .b { animation-delay: -3s; animation-duration: 4.7s; }
+      .c { animation-delay: -1.8s; animation-duration: 2.8s; }
+    }
+    @keyframes glint { from { opacity: .23; } to { opacity: 1; } }
+  </style>
+  <rect x="0" y="0" width="960" height="98" fill="#1c1643"/>
+  <rect x="0" y="0" width="5" height="98" fill="#ffcd74"/>
+  <path d="M31 20h44v8h12v22h-8v6H68v7h-9v8h12v7H35v-7h12v-8h-9v-7H27v-6h-8V28h12Z M31 34h-6v10h6Z M75 34v10h6V34Z" fill="#ffcd74" fill-rule="evenodd"/>
+  <path d="M37 26h7v19h-7Z" fill="#fff4c9"/>
+  <path d="M53 29v4h-7v5h4v6h6v-6h4v-5h-7Z" fill="#df8836"/>
+  <text x="110" y="60" fill="#ffcd74" font-size="33" font-weight="bold">Gold Medal</text>
+  <text x="360" y="59" fill="#fff8f1" font-size="29">2026 ICPC Asia Shanghai</text>
+  <g class="a">
+    <rect x="814" y="48" width="9" height="9" fill="#a5ebff"/>
+  </g>
+  <g class="b">
+    <rect x="834" y="45" width="9" height="9" fill="#a5ebff"/>
+  </g>
+  <g class="c">
+    <rect x="854" y="42" width="9" height="9" fill="#a5ebff"/>
+  </g>
+  <g class="a">
+    <rect x="874" y="39" width="9" height="9" fill="#a5ebff"/>
+  </g>
+  <g class="b">
+    <rect x="894" y="48" width="9" height="9" fill="#ffcd74"/>
+  </g>
+  <g class="c">
+    <rect x="914" y="45" width="9" height="9" fill="#ffcd74"/>
+  </g>
+</svg>
