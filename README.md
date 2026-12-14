@@ -32,9 +32,9 @@ I was the student lead of Shandong University’s ACM-ICPC Lab in 2024–25. My 
 
 ### `~/` GitHub stats
 
-<p align="center">
-  <img src="https://github-readme-stats-eight-theta.vercel.app/api?username=Dregen-Yor&amp;show_icons=true&amp;theme=material-palenight&amp;include_all_commits=true&amp;count_private=true" alt="Dregen-Yor’s GitHub statistics including stars, commits, pull requests, issues and contributions" width="495">
-</p>
+[![Repository galaxy — one star per public, non-fork repository, sized by GitHub stars](assets/galaxy.svg)](https://github.com/Dregen-Yor?tab=repositories)
+
+[![Daily GitHub contributions over the last 30 days](assets/contributions.svg)](https://github.com/Dregen-Yor?tab=overview)
 
 <details>
 <summary>Tools &amp; platforms</summary>

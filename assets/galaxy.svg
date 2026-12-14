@@ -1,0 +1,237 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     viewBox="0 0 960 330" width="960" height="330" role="img" aria-labelledby="title">
+<title id="title">Dregen-Yor · 412 Commits, 165 Stars, 29 Pull requests, 24 Issues</title>
+<style>
+  text { font-family: Menlo, Consolas, monospace; fill: #b3bfd0 }
+  .value { font-family: Georgia, serif; fill: #fffaf2 }
+  .gold { fill: #ffdaa1 }
+  .label { fill: #ffdaa1; stroke: #070b12; stroke-width: 4; paint-order: stroke }
+  @media (prefers-reduced-motion: no-preference) {
+    .pulse { animation: shine 3s ease-in-out infinite alternate }
+    .slow { animation: shine 4.5s ease-in-out -2s infinite alternate }
+    .orbit { animation: drift 120s linear infinite; transform-origin: 0 0 }
+    .trace { animation: glide 9s linear infinite }
+  }
+  @keyframes shine { from {opacity:.46} to {opacity:1} }
+  @keyframes drift { to {transform:rotate(360deg)} }
+  @keyframes glide { to {stroke-dashoffset:-1000} }
+</style>
+<rect width="960" height="330" fill="#070b12"/>
+<defs><radialGradient id="amber"><stop stop-color="#ffac5f"/><stop offset="1" stop-color="#ffac5f" stop-opacity="0"/></radialGradient>
+<radialGradient id="ice"><stop stop-color="#92badf"/><stop offset="1" stop-color="#92badf" stop-opacity="0"/></radialGradient>
+<radialGradient id="core"><stop stop-color="#fff1be"/><stop offset="1" stop-color="#fff1be" stop-opacity="0"/></radialGradient>
+<g id="arm">
+<path stroke="#bedaff" stroke-width="1" opacity="0.5" d="M-181.9 62.3h1.9M7.6 56.1h2.1M48.1 25.1h1.9M-40.1 106.3h2.3M13.6 60.9h2.2M13.5 45.0h1.0M-107.9 99.9h2.1M21.0 2.1h1.9M32.2 34.7h2.0M18.7 -8.0h1.0M-218.3 49.1h2.1M-20.8 87.9h1.4M-66.8 114.6h2.0M42.9 22.9h1.2M-47.4 140.8h0.8M-146.4 102.6h0.6M-59.3 83.8h2.2M23.3 5.2h2.0M29.0 15.3h1.9M33.4 23.3h1.7M-165.5 83.0h2.0M-47.1 123.2h2.0M29.4 79.8h1.9M-81.0 95.6h1.3M-151.7 54.0h0.8M-97.8 94.2h0.9M13.7 44.8h2.2M25.1 29.5h0.7M25.7 -1.2h2.3M-132.7 57.0h2.2M-101.0 117.6h1.5M-70.9 85.4h0.7M34.2 60.0h1.6M-2.8 85.1h1.6M26.7 34.7h1.2M-21.8 116.9h0.6M-80.7 124.3h1.9M-88.1 149.2h1.4M30.8 29.0h1.0M26.6 1.4h1.5M25.2 1.3h1.5M-87.4 69.6h1.6M-173.1 113.8h0.6M-167.8 27.0h2.2M22.7 47.3h1.7M-27.1 129.9h1.2M23.6 7.5h2.0M-47.2 94.8h2.1M-10.3 92.1h2.2M33.0 14.0h1.9M-11.3 67.1h1.9M-86.7 77.6h0.7M27.5 6.2h0.9M-166.3 54.9h1.9M-97.6 93.4h0.7M-127.8 73.5h1.5M-210.2 21.5h1.3M27.5 1.1h1.1M42.8 39.2h1.7M-154.4 59.5h2.1M25.2 19.8h1.5M-168.1 143.7h0.8M14.9 33.9h2.1M22.8 52.4h0.9M-34.5 83.8h2.3M-169.1 103.8h0.7M-181.6 103.2h1.1M-24.1 130.9h0.9M40.1 12.2h2.1M24.2 -5.7h1.7M13.2 89.5h1.0M-159.7 96.9h0.8M-172.6 110.0h1.2M-219.7 58.7h1.0M-117.6 106.2h1.1M-36.1 79.8h1.3M13.6 -12.5h1.3M-194.8 105.4h0.8M-153.4 103.2h0.6M16.0 42.7h0.8M27.4 81.4h1.0M27.6 1.9h1.0M-196.3 -27.1h2.2M36.6 27.7h0.9M-45.1 79.4h1.0M-6.6 83.8h1.4M-60.9 100.4h2.1M18.5 69.5h1.4M-48.0 88.5h1.4M-15.8 111.3h0.7M24.3 -0.2h0.6M19.8 58.4h0.9M26.2 2.2h1.8M17.8 -2.9h1.8M18.7 2.0h1.2M-209.9 38.7h1.6M33.8 44.1h1.1M19.2 -3.0h1.9M31.3 50.5h2.1M-129.8 83.4h2.1M-28.9 98.4h1.2M15.5 32.6h1.0M13.6 50.0h1.0M-121.9 133.4h2.1M-69.0 114.3h1.3M20.7 -2.8h1.2M23.8 52.4h1.7M-184.4 56.3h1.8M31.3 49.6h1.1M-50.4 91.0h1.1M21.0 93.9h1.1M45.5 36.1h1.2M-192.1 2.7h1.9M20.9 51.8h0.9M-120.9 109.6h0.8M12.2 -14.7h2.3M-80.1 118.3h1.2M-9.9 97.0h1.4M-37.0 105.0h1.4M-92.0 71.6h1.4M8.8 85.2h2.0M24.1 12.7h1.2M36.0 17.7h1.8M-103.5 107.6h1.1M11.2 67.9h1.8M38.2 16.0h2.2M7.8 109.2h1.7M8.0 75.8h1.4M17.0 58.0h0.9M29.9 6.5h1.5M36.9 28.0h0.7M-139.6 49.0h0.7M-175.5 20.9h1.3M-130.1 104.2h1.4M30.1 30.4h1.4M-219.3 -5.5h1.1M23.6 59.4h0.7M-77.7 102.1h1.4M-172.7 134.3h0.9M-25.3 96.4h2.0M-112.4 138.5h0.8M24.7 43.2h0.7M40.6 5.0h0.7M-150.7 104.0h1.9M-127.3 142.7h1.0M40.1 10.2h1.7M-101.1 70.6h2.2M-92.1 63.2h1.0M-146.7 44.1h1.8M25.4 1.5h1.5M30.0 5.0h2.2M-162.1 48.3h0.9M23.5 75.1h1.4M-183.0 58.2h1.4M-96.9 116.5h1.5M-2.3 59.5h1.5M-19.0 75.1h0.8M24.9 53.5h2.1M27.2 41.4h1.3M-207.0 22.7h1.1M-45.4 117.3h1.0M-135.5 89.0h2.2M13.4 -12.3h2.2M18.2 -5.1h1.6M-148.2 105.1h2.3M27.5 13.7h0.8M26.4 0.8h1.7M-181.8 67.9h0.7M-165.1 98.1h2.2M28.8 -0.0h1.6M41.9 2.0h1.4M38.3 35.3h1.5M-94.0 154.2h0.7M29.8 -5.9h1.6M22.0 -0.1h1.1M16.7 31.8h2.1M-90.9 137.9h1.3M-48.6 89.0h0.8M32.1 0.2h1.4M-98.7 93.0h1.4M19.3 62.7h1.2M5.5 69.4h1.9M16.6 37.2h1.8M20.6 37.5h0.8M-47.0 105.0h2.2M36.3 47.3h2.1M-152.4 84.8h1.1M18.9 3.9h1.9M17.0 -9.0h2.0M-29.0 140.3h2.1M-41.1 75.5h2.1M-106.9 177.9h1.0M-168.5 79.8h0.7M28.0 65.0h1.0M-154.3 51.9h1.1M2.2 59.5h1.4M23.1 -2.0h1.2M-138.2 114.7h2.0M25.5 16.1h1.7M1.7 84.1h1.6M32.8 29.6h1.7M-141.5 82.5h0.7M19.6 -11.5h1.4M-118.5 81.3h1.4M-86.0 86.1h1.7M-162.2 111.0h1.3M45.3 39.7h0.9M34.5 40.4h1.5M23.9 -8.9h1.9M-111.9 128.8h1.7M15.0 53.9h1.6M26.8 30.4h0.7M-69.3 101.9h2.0M20.7 39.9h1.2M29.1 40.2h2.0M-109.9 98.8h1.1M30.4 4.8h2.2M-4.3 80.8h1.5M4.6 76.3h0.6M29.1 6.2h1.2M-93.5 112.2h1.1M-106.9 102.5h0.7M25.3 38.8h0.6M22.5 45.1h1.6M29.0 90.7h1.0M26.3 9.5h1.0M-11.0 84.9h1.6M31.4 9.2h1.8M-163.8 65.8h2.1M17.0 -6.4h1.4M29.7 -6.1h2.0M38.9 5.4h1.7M31.0 17.4h0.9M-191.2 75.4h1.9M6.5 124.6h1.0M16.0 -8.4h1.7M-99.0 158.8h2.1M-94.6 98.6h1.7M-12.7 111.9h1.6M17.6 -9.1h1.7M-104.1 123.3h0.7M35.8 5.4h2.2M-66.7 101.9h1.3M-178.1 94.2h2.0M-16.7 77.9h0.6M-158.1 44.1h0.8M-147.8 163.2h1.0M26.2 -5.3h1.7M26.2 3.9h2.2M-169.0 87.3h1.8M-202.0 24.0h1.0M-185.1 131.1h1.9M-106.7 98.7h1.8M-10.9 71.1h2.0M-196.4 81.0h0.8M-195.1 56.8h0.8M-5.3 110.1h1.8M-118.3 89.8h1.2M-41.5 105.6h0.6M-206.5 73.7h1.9M7.6 109.2h1.3M23.7 10.4h0.9M34.0 67.3h1.8M-85.0 128.6h0.7M-147.5 93.9h1.0M-33.2 76.6h1.0M-54.5 147.3h1.1M31.9 82.8h0.8M-91.8 114.0h1.0M-34.7 129.9h2.1M-103.0 128.2h2.2M33.9 15.6h1.5M-13.7 77.7h1.7M34.8 7.0h1.9M22.4 10.6h1.1M34.4 49.5h1.4M-63.5 102.9h2.1M-40.1 109.9h2.2M-126.0 155.5h1.1M-127.9 129.1h2.0M-200.5 18.0h1.9M32.8 27.1h1.2M-103.7 103.9h1.8M13.7 83.8h1.5M16.6 -8.8h1.1M29.7 27.0h1.3M17.4 -13.1h1.4M-128.0 96.9h1.1M37.2 39.4h1.2M21.2 52.9h1.3M-141.6 54.8h1.0M47.1 12.9h2.2M-91.0 94.1h2.3M-139.5 76.3h1.3M-94.0 88.9h0.8M-141.2 67.9h1.3M20.4 58.6h1.6M7.4 70.2h1.5M-38.5 102.7h1.4M-202.4 81.3h1.5M-160.6 46.6h1.9M28.1 -1.8h1.9M18.5 68.8h2.3M24.3 -4.3h1.8M25.0 -2.0h1.5M29.3 14.4h1.2M-135.0 110.4h1.7M18.0 -8.7h1.3M-137.2 121.0h1.2M27.5 -0.6h1.6M23.1 -1.4h0.8M22.8 36.3h1.8M25.5 38.9h1.9M14.7 -10.9h1.9M26.7 2.9h1.2M31.2 40.2h1.7M33.7 23.8h1.0M-197.1 51.6h2.0M27.4 7.7h1.6M37.0 23.8h1.1M30.9 66.6h1.9M28.0 29.6h1.0M-193.2 80.6h0.9M30.1 0.1h1.1M31.1 7.8h1.3M-86.1 112.0h0.8M-188.3 118.2h1.2M-30.2 73.3h0.7M-37.7 106.7h1.9M-207.6 39.6h1.6M51.1 51.3h1.1M-217.5 39.3h1.5M-149.6 45.3h1.7M45.3 50.0h0.7M-54.8 90.0h0.7M-155.4 127.8h1.2M-112.9 147.7h2.3M-18.5 84.8h2.1M-66.7 165.8h2.3M26.8 -10.8h1.6"/>
+<path stroke="#f6b771" stroke-width="1.6" opacity="0.5" d="M-191.2 12.9h0.8M18.5 -0.3h1.4M-158.4 40.5h2.2M-81.4 118.7h2.1M-183.2 62.1h0.7M-7.4 66.3h1.5M-0.0 116.8h1.3M-128.1 112.6h2.3M6.7 110.4h1.0M32.7 28.1h1.2M-218.2 -16.4h0.8M32.3 -3.1h1.8M-81.6 101.2h1.8M-76.8 69.0h0.9M-128.5 126.4h1.8M14.4 109.2h2.0M-158.9 115.7h2.1M27.8 35.7h2.2M35.3 19.5h1.5M-78.1 86.2h1.7M40.0 34.1h1.3M36.1 -0.2h0.7M21.5 -7.0h1.2M32.3 -1.3h1.3M26.7 31.8h2.2M-189.1 37.9h2.3M18.0 -2.7h2.0M15.6 33.8h1.5M26.4 5.8h1.2M-158.1 61.9h1.0M25.9 32.9h1.3M22.8 -9.9h0.8M-155.6 123.9h1.5M-10.0 61.8h2.2M-71.4 106.8h1.9M-152.2 41.5h1.8M-124.2 156.8h1.5M33.1 66.2h0.7M-181.0 36.6h1.6M2.2 114.4h2.1M-185.2 0.1h1.3M-157.1 153.7h1.2M18.4 -3.7h1.2M25.4 21.9h2.1M-212.3 14.5h0.9M-165.5 45.7h1.3M39.3 34.0h2.1M36.7 98.0h1.6M15.7 113.4h1.4M3.8 81.0h2.3M31.9 41.1h1.4M34.2 26.5h1.2M33.8 76.6h1.0M-108.2 102.5h0.8M-108.7 98.2h0.7M-33.2 109.9h1.5M-207.6 11.5h1.1M16.9 42.1h2.2M7.6 73.6h0.6M-38.0 135.1h0.8M-26.0 131.1h1.3M21.7 57.8h2.1M-20.5 82.9h1.1M25.7 5.4h2.2M27.1 14.5h1.0M30.1 49.5h0.7M20.6 0.7h2.3M30.7 26.0h1.4M17.5 62.6h1.1M24.6 92.1h2.1M-117.9 88.7h1.6M15.6 53.7h1.7M-8.9 91.6h1.5M32.2 57.7h2.2M-94.1 114.2h2.1M-62.5 153.3h0.6M-105.5 117.9h0.8M-42.1 143.2h1.8M-91.9 148.0h1.4M17.2 -11.7h2.3M41.5 51.2h0.8M-40.8 97.9h1.8M-134.2 68.3h2.1M-150.8 65.4h1.1M-155.5 37.9h0.7M16.2 -13.3h2.1M-128.0 93.9h1.3M-13.7 91.4h2.2M-185.7 42.5h1.7M-95.8 94.3h1.0M37.6 13.4h1.8M16.8 86.1h2.1M34.2 57.9h2.2M22.6 4.7h2.0M39.1 42.1h1.1M38.9 13.2h0.7M24.1 1.0h2.0M22.6 -8.3h1.0M-174.7 86.2h1.9M24.1 27.1h0.9M-49.3 90.8h1.6M-100.3 122.3h2.2M17.9 -2.9h1.1M23.3 82.0h1.4M-198.1 22.7h1.6M22.5 58.2h2.3M9.1 81.6h1.3M-128.0 98.6h1.0M-194.2 23.8h2.2M-110.7 161.6h1.0M16.3 -8.3h1.4M0.3 83.1h1.1M-193.6 115.9h1.0M-188.6 95.4h1.5M51.4 29.5h1.3M-91.0 177.7h0.7M-2.9 85.9h0.6M40.7 9.6h1.8M-104.0 82.1h2.1M36.6 29.2h1.9M-187.8 117.0h0.8M17.7 -6.1h1.9M20.9 65.7h1.9M-135.0 96.9h1.4M-59.9 96.5h1.9M-19.1 88.6h1.2M-1.1 72.9h2.2M-201.5 -5.2h1.3M21.8 56.6h1.4M-218.4 28.7h1.0M43.1 43.9h0.7M-88.3 86.9h1.5M15.0 53.7h1.7M19.1 -10.4h2.1M30.2 28.6h2.1M-139.8 34.0h0.7M-174.1 66.2h1.0M17.0 -6.3h0.7M49.7 35.2h1.9M44.3 15.7h1.2M28.7 31.6h0.7M-153.8 63.2h1.3M13.9 49.7h1.5M-131.8 153.4h1.0M47.5 46.2h0.8M-82.9 89.5h0.7M-47.0 86.9h1.6M-25.5 125.0h1.5M-164.3 63.1h1.6M-206.5 56.3h1.0M27.4 29.2h1.7M-60.6 144.7h1.5M18.7 77.8h1.4M-192.6 121.6h1.3M-110.4 120.1h1.0M-224.6 19.0h1.9M-214.5 64.8h0.8M-158.2 129.6h0.8M34.6 55.7h0.8M-28.6 117.3h1.6M26.4 22.5h1.2M-148.0 93.5h2.0M-144.8 115.1h1.7M-66.3 121.5h1.3M-175.5 85.8h1.4M0.1 83.4h1.2M-124.1 72.1h1.1M-91.7 119.9h0.9M36.1 18.5h0.8M-68.9 82.2h1.7M-55.2 101.0h0.8M-14.5 86.8h2.0M38.4 45.3h1.5M23.1 59.5h0.7M13.6 -11.9h1.9M-106.6 155.6h1.3M25.6 -1.5h1.5M25.4 47.9h0.8M-190.8 69.6h1.9M-187.7 125.1h1.2M-78.1 94.5h1.3M17.8 -6.4h2.1M-15.8 74.7h1.3M-216.0 8.8h1.5M-202.8 105.3h0.7M-104.9 94.9h1.8M17.6 -8.0h1.5M35.0 23.5h1.9M-8.9 68.9h1.7M-104.1 113.4h1.6M-53.0 124.4h0.9M29.4 7.0h1.1M-51.4 109.1h0.7M23.3 27.5h1.3M19.0 3.7h2.2M-72.5 72.8h1.2M54.0 46.9h2.0M-51.8 87.3h1.0M-35.8 159.0h0.8M13.0 67.1h1.7M-158.8 160.3h1.1M-67.5 86.4h0.7M-141.5 94.8h1.9M-40.1 100.3h0.9M40.4 67.0h1.8M-103.1 153.2h1.1M-210.5 -13.2h2.2M33.2 43.1h0.7M-171.2 70.2h0.6M28.7 12.0h1.2M-153.0 96.7h0.8M-17.2 91.3h1.1M32.3 31.2h0.9M35.7 80.1h1.5M16.7 38.4h0.9M30.6 30.5h1.9M26.7 22.5h0.7M-98.5 93.9h0.9M20.0 7.5h1.9M23.5 6.7h0.9M-25.5 117.8h1.9M-188.7 61.5h0.9M-222.9 49.2h0.9M-129.9 53.9h1.2M25.0 76.2h1.7M-15.1 67.7h1.0M-182.2 72.3h1.0M-106.3 76.1h1.1M-212.2 -19.5h2.2M12.5 36.5h1.0M20.2 0.5h1.1M-118.0 113.6h2.0M31.7 8.7h1.5M23.4 0.7h1.0M21.5 -0.8h1.2M20.7 4.7h2.1M-96.4 127.4h1.9M37.7 58.6h1.1M-66.8 133.8h2.2M15.8 58.8h1.7M33.0 4.3h2.1M-108.3 171.1h1.8M-204.3 98.6h1.8M-0.5 72.1h1.8M29.3 15.7h0.9M-221.1 6.5h2.3M-126.4 68.7h0.9M22.2 -2.5h1.8M-52.4 149.9h0.6M39.3 15.7h0.9M38.6 42.9h2.0M-62.7 95.8h1.7M-81.3 128.5h2.2M37.1 33.2h1.7M47.0 22.1h1.2M-58.8 122.8h1.6M30.2 0.5h1.0M23.2 54.2h0.8M26.2 4.6h2.2M29.5 18.2h1.0M27.9 30.4h1.9M17.3 53.7h2.0M-77.5 147.7h0.7M15.0 -12.8h1.3M27.3 42.2h1.3M-179.5 75.6h1.9M-47.2 87.0h1.7M-14.2 102.9h2.0M17.3 48.3h0.7M-97.5 151.6h0.9M-209.4 28.2h2.1M-126.1 66.1h1.3M-78.5 66.0h2.2M-170.3 127.8h1.2M44.1 25.3h0.8M-57.6 87.4h2.3M-5.2 81.0h2.0M30.5 6.3h1.5M-193.5 27.2h1.7M-203.4 98.0h2.0M-107.3 103.8h0.9M-49.3 80.7h1.4M-213.0 26.1h0.7M-45.8 101.8h1.1M-37.4 118.7h1.9M-64.7 155.2h1.3M28.2 35.7h0.9M7.7 76.6h1.7M-100.4 93.7h0.8M18.5 32.5h1.3M-37.9 133.6h1.8M-122.7 51.0h2.1M-106.7 57.5h1.9M-159.5 92.8h1.8M-216.7 42.8h0.9M11.2 81.1h1.4M-98.2 114.0h1.1M-168.0 77.2h1.7M-11.5 100.3h1.6M-193.1 48.6h1.5M-77.4 116.9h1.7M14.7 -14.4h1.7M27.6 2.5h2.0M-38.7 70.6h0.6M19.6 0.9h1.6M-61.2 127.7h2.2M31.0 38.8h2.1M-0.7 70.5h2.1M-46.2 105.4h2.1M-145.6 75.3h0.9M-207.0 43.9h1.6M-192.5 12.6h1.8M16.3 -12.0h0.9M45.9 22.3h1.2M-113.9 129.9h1.3M-8.9 74.9h2.2M28.9 38.7h1.6M-124.1 122.6h0.8M-7.2 107.3h2.2M-26.2 96.4h2.0M-47.4 109.6h1.8M-64.6 156.3h1.3M48.8 49.2h1.7M-133.6 94.5h1.3M-1.6 94.7h0.9M20.2 33.8h1.6M28.9 28.5h2.1M24.3 7.6h2.2M-0.6 96.7h2.1M19.6 25.9h2.1M-11.3 95.4h1.3M8.1 53.8h1.5M-113.5 123.5h1.5M31.5 38.7h2.2M21.5 69.5h1.5M-105.4 63.0h2.1M-11.2 67.8h0.9M-83.9 129.0h1.4M31.8 37.1h0.7M-165.1 50.7h2.1"/>
+<path stroke="#fff1c6" stroke-width="1.2" opacity="0.72" d="M-84.1 88.1h1.7M6.3 55.2h2.1M-151.6 54.8h0.8M26.7 13.8h1.1M-10.6 95.7h1.8M-129.0 135.6h1.6M-28.4 100.7h1.4M27.6 5.1h1.3M-48.6 82.9h1.6M41.7 4.2h0.9M42.1 52.3h1.3M28.6 37.3h1.9M-67.1 68.6h1.2M24.1 41.5h1.2M-114.6 108.8h1.0M23.7 11.8h0.7M33.1 26.8h1.4M-96.6 101.8h2.1M15.0 -10.1h2.3M-175.3 142.1h1.8M-65.3 72.8h2.2M23.8 14.5h0.8M-58.6 95.5h2.0M39.7 18.1h1.3M14.2 35.6h0.9M-80.9 72.9h1.2M-30.1 135.7h1.9M-179.3 84.4h1.7M23.1 10.5h1.5M30.2 35.0h1.6M-139.4 129.8h2.3M-49.9 91.8h0.8M-8.5 98.7h1.0M-29.5 93.5h1.3M26.6 21.5h1.4M24.7 58.3h1.2M9.5 49.5h0.9M26.6 82.4h1.2M3.6 81.5h1.9M-12.8 102.5h1.8M34.1 1.0h1.3M21.0 78.8h2.2M30.8 16.8h0.9M36.9 33.2h0.6M29.2 4.3h1.6M15.3 38.4h1.3M-133.8 73.8h1.1M-49.1 154.2h2.1M-217.0 41.3h0.8M19.2 -0.5h2.0M-200.3 81.3h1.1M-146.8 87.4h1.4M20.9 37.6h0.8M-11.6 82.4h0.8M-143.6 117.1h1.2M21.1 50.2h1.0M-34.2 89.3h1.6M37.3 24.7h1.3M-42.1 101.6h1.0M-182.8 75.1h2.0M-107.3 123.3h0.6M-132.3 139.3h2.2M-57.4 123.7h1.0M22.5 42.1h1.5M-41.3 109.4h1.5M-21.2 85.5h1.3M33.5 12.8h2.3M27.3 10.1h2.2M-51.8 68.2h1.1M14.0 -11.8h0.9M-27.4 98.8h2.0M-162.0 71.0h2.3M-148.4 89.4h1.1M25.9 10.1h1.5M-115.8 70.7h1.3M-26.1 71.0h1.6M-25.6 129.6h1.8M12.4 68.6h2.0M-167.3 110.1h1.7M8.1 77.8h0.9M-84.8 111.8h1.9M26.0 9.9h2.2M-137.2 35.5h0.8M10.1 81.2h1.7M-85.3 113.5h1.6M39.3 56.3h1.5M-57.6 129.1h2.0M-104.5 129.2h1.7M33.9 34.4h1.5M-159.4 83.1h0.7M-148.0 102.4h1.9M33.0 38.6h1.6M-69.5 130.1h1.7M23.2 0.8h1.5M18.7 56.4h2.1M-186.4 132.2h0.6M21.2 1.4h2.2M-190.4 24.0h1.8M-112.2 131.8h0.7M-37.2 153.8h0.8M-96.9 124.9h1.0M-94.3 173.1h2.0M27.6 -3.5h1.5M-4.1 75.6h0.7M14.6 54.5h0.9M-123.0 131.7h1.8M-160.5 135.1h0.9M-33.6 100.3h2.3M25.9 11.2h1.9M36.1 19.8h1.7M2.8 95.0h1.2M11.5 103.4h1.3M27.0 27.6h2.1M-88.6 84.8h1.1M21.4 42.5h1.7M20.4 84.2h1.5M-19.3 73.1h1.7M23.6 18.9h1.7M23.6 64.9h2.0M-103.5 105.0h1.1M25.9 -1.1h1.5M-214.0 -53.7h1.1M25.6 11.1h2.0M-62.3 117.1h2.1M-71.5 78.2h1.6M-64.1 126.1h1.7M7.6 108.8h2.0M-64.9 152.1h1.8M43.0 41.9h1.1M-48.2 105.1h1.0M-88.6 163.6h0.7M-33.9 94.5h1.2M24.8 46.1h1.4M31.5 26.6h1.5M-164.4 21.2h0.8M-57.3 161.9h0.9M-156.6 89.9h1.7M21.9 3.6h2.3M-89.4 80.6h1.7M14.7 73.8h1.8M-48.0 81.4h1.3M-159.5 131.5h1.7M-197.7 62.2h1.6M28.1 3.2h0.9M-120.5 101.0h2.1M-106.0 123.2h2.2M-159.3 146.0h0.7M39.0 6.2h1.8M-68.5 83.3h2.1M32.3 10.6h1.7M-64.7 81.8h0.9M-113.3 113.4h0.9M-43.7 124.1h1.7M-18.7 62.2h1.0M-26.1 97.9h1.2M-82.7 111.7h1.1M18.1 40.1h2.0M0.7 62.5h0.8M31.1 9.4h2.1M-68.6 91.6h0.8M-120.4 89.9h1.2M-58.4 150.9h1.3M-121.2 150.5h1.4M35.4 29.9h1.8M5.7 64.5h1.8M-25.7 138.2h1.5M31.1 1.8h2.2M-4.0 94.2h2.2M32.7 16.8h0.7M-58.2 96.8h1.3M-153.3 156.0h1.7M-100.4 71.5h1.7M-158.2 82.2h1.9M-201.4 98.9h1.9M-205.0 0.5h1.2M-73.9 126.8h1.2M-148.7 130.2h1.6M-51.8 89.3h0.8M19.8 50.1h2.3M-74.3 103.0h2.3M-16.9 147.7h1.8M32.5 7.0h1.0M-99.5 143.8h2.2M-22.5 80.8h2.2M28.4 1.7h2.3M-209.1 -7.9h0.6M12.1 83.5h1.9M-37.8 116.5h1.0M35.4 61.3h1.8M15.5 -9.7h1.7M-3.7 97.9h1.5M-64.8 113.5h1.1M33.3 22.9h0.9M-197.6 69.8h1.7M-186.9 41.5h1.3M-115.5 108.4h0.8M-6.2 54.7h1.8M23.3 14.7h1.8M11.1 91.9h1.8M-136.6 105.5h1.1M30.7 7.8h0.7M-160.9 50.0h1.3M-175.6 10.1h1.9M-52.0 109.9h2.2M-20.0 89.3h1.3M20.9 51.7h1.9M22.2 2.3h1.6M27.1 72.9h1.8M5.1 63.7h1.7M22.7 1.1h1.8M-162.9 21.3h2.1M-27.6 98.9h2.0M35.7 16.4h1.6M5.6 87.6h1.4M18.5 0.8h0.8M26.5 43.4h1.6M-208.7 -14.2h1.1M-196.3 82.4h1.8M22.5 3.3h0.7M-132.8 160.2h0.6M33.0 2.7h1.1M-88.8 133.1h2.0M9.8 56.1h2.1M-75.5 67.4h2.3M-131.4 121.9h2.3M-164.7 91.4h1.8M7.9 66.1h1.6M24.3 5.6h1.8M-104.4 79.5h1.1M-102.4 113.5h1.5M41.8 10.3h0.9M-141.5 60.8h1.3M16.6 -8.0h0.7M10.6 -16.2h1.0M-67.2 129.1h1.4M-27.7 82.6h1.9M44.7 44.5h1.4M10.7 83.1h0.8M36.6 11.0h2.3M6.5 79.5h1.3M-154.1 74.0h0.7M-195.7 -2.3h0.6M-21.8 154.6h1.2M25.0 52.9h1.2M-65.4 93.7h2.0M-23.7 80.9h1.7M26.0 -5.6h0.6M-179.2 57.6h0.7M-14.5 113.6h1.4M22.6 21.3h2.3M24.9 20.6h2.1M35.8 62.5h1.7M-136.7 66.1h0.9M18.1 -10.2h0.8M-148.2 125.0h2.0M-102.4 116.7h2.0M-98.1 106.7h1.6M-175.6 137.4h1.1M22.4 -11.1h0.9M26.5 18.2h2.3M-32.7 126.6h1.5M24.8 -2.8h2.1M-216.3 14.7h2.2M-24.1 109.1h0.8M13.7 47.0h0.6M-140.0 87.3h1.7M28.1 46.7h1.1M20.4 71.0h1.1M-207.8 -3.6h2.2M32.7 9.5h2.2M-178.4 138.4h1.6M11.9 -13.8h1.0M-79.9 78.8h2.2M-9.3 82.3h1.8M-202.6 35.3h0.8M38.2 16.1h1.5M21.8 -14.6h1.2M-68.7 158.1h2.1M-101.9 82.5h1.4M16.9 -9.6h1.1M28.8 15.5h1.6M30.8 5.4h2.2M-107.1 113.1h0.8M34.2 -1.4h0.7M28.2 29.8h1.8M-193.6 73.1h1.2M-80.2 87.8h1.4M-80.5 115.2h1.0M-57.1 157.1h2.0M-106.8 74.9h1.6M26.4 21.2h1.2M32.0 15.1h2.1M-118.3 114.6h0.9M-78.2 112.2h1.7M-155.4 101.6h2.2M20.5 -5.0h2.0M5.4 58.9h2.3M-17.9 68.0h0.8M-142.7 88.5h2.0M-82.0 125.2h2.1M-109.0 53.0h1.1M-63.5 87.9h1.3M-21.4 109.9h2.1M47.8 37.7h1.7M6.1 74.2h1.2M11.7 69.5h2.0M21.5 69.5h1.0M34.1 30.0h0.8M-35.8 141.9h1.7M-163.7 101.7h1.2M-185.8 124.3h1.9M19.9 -9.6h2.1M-142.2 132.7h1.9M-49.5 85.3h1.3M28.7 0.8h1.8M-15.2 131.4h1.7M29.0 52.6h2.1M-69.3 130.2h2.2M36.4 35.3h2.2M-91.1 88.4h1.3M-142.3 133.2h1.6M-82.4 108.4h1.4M-138.1 103.7h0.8M-13.9 100.0h0.8M23.3 -1.7h1.3M-22.3 89.1h2.0M28.4 11.3h2.3M33.9 67.7h1.5M35.7 32.9h1.9M-104.1 148.0h1.7M-198.8 95.2h2.2M-173.9 34.9h2.2M18.2 -10.7h2.1M24.4 71.9h1.4M-167.4 85.9h1.1M17.6 -6.1h1.8M-173.2 80.4h1.4M-20.6 92.8h0.6M-70.3 158.6h1.9M-37.3 86.8h0.8"/>
+<path stroke="#f8c287" stroke-width="2" opacity="0.3" d="M-179.7 -3.0h1.8M-135.0 85.0h1.1M-58.1 83.2h1.5M-37.9 130.2h1.9M-11.9 104.4h1.2M10.0 65.2h0.9M-16.5 89.8h1.5M-45.4 115.8h1.0M-143.2 126.1h2.0M-12.5 98.9h1.7M-141.5 88.5h2.0M23.9 0.1h0.7M34.4 34.2h2.0M29.0 24.6h2.0M34.2 37.4h0.7M29.1 72.8h0.8M-70.6 125.7h2.1M45.7 67.7h1.4M-156.9 41.5h2.1M19.0 93.8h1.1M13.2 35.4h0.7M8.9 60.6h0.8M-70.6 164.8h1.6M17.6 -9.5h1.9M-47.5 89.0h1.0M31.4 6.1h1.4M17.7 -7.0h1.3M-183.8 44.7h0.8M2.3 73.3h1.4M35.5 16.6h1.0M31.0 13.6h2.0M42.7 39.7h0.9M-5.3 89.6h0.8M28.8 7.4h1.7M-124.7 110.2h1.2M22.0 46.0h1.6M26.8 16.7h1.2M17.8 -6.5h1.9M-8.4 89.4h1.1M28.8 31.6h1.1M24.1 -1.0h1.3M22.3 -6.7h2.0M23.1 -1.5h1.6M-14.0 127.5h1.6M-125.4 117.1h1.3M18.4 -9.3h1.5M-19.6 116.6h2.1M33.6 59.3h1.2M33.6 59.8h2.0M-153.5 57.5h0.9M-22.6 134.3h2.2M-89.5 76.8h1.2M17.9 -7.2h1.7M38.4 4.4h1.0M3.2 72.1h2.0M19.5 -8.6h1.4M20.1 62.1h1.5M28.3 58.1h2.3M24.6 18.4h0.8M-162.9 42.5h1.7M23.5 17.8h0.7M19.3 51.0h1.5M20.8 -2.8h2.0M30.1 25.2h1.2M-76.7 84.4h0.7M-179.6 74.0h1.8M-78.8 90.1h1.9M-173.9 70.3h1.9M18.1 -9.6h2.3M8.3 68.4h1.8M33.3 30.5h1.6M-0.5 77.2h1.5M0.9 130.2h0.7M-16.5 87.0h1.8M18.3 58.6h1.0M-138.7 157.2h0.6M-13.8 68.5h0.9M-54.6 90.2h2.0M-41.1 95.4h2.2M-191.9 19.0h0.6M23.5 28.0h1.3M24.7 -2.7h1.6M21.0 -5.2h2.2M16.5 98.7h1.5M-3.7 97.4h1.9M44.9 17.1h1.6M-11.3 76.3h1.5M-62.4 102.2h0.7M-15.3 95.5h1.9M11.4 70.9h1.0M-219.8 -21.3h2.1M33.9 72.7h2.0M37.6 53.1h1.7M16.3 -7.8h1.9M-153.2 81.5h1.2M-128.9 106.8h1.3M22.5 23.3h1.5M-16.9 71.5h1.4M-51.4 86.1h1.7M1.3 109.1h1.4M-1.1 69.1h1.8M-51.3 93.7h1.0M-102.0 123.3h1.0M-1.9 79.6h0.7M1.0 82.3h0.6M-9.9 108.6h1.1M-11.6 84.1h1.6M0.6 78.8h1.8M-27.9 116.3h1.1M-84.2 128.6h0.7M-129.1 100.7h0.9M-153.7 133.4h0.6M23.9 22.1h1.0M27.9 84.4h2.1M-221.7 -1.7h1.6M-74.9 64.0h1.8M-204.3 76.5h1.8M-166.8 112.0h1.0M2.1 94.8h1.0M-192.8 48.7h1.0M-177.9 119.0h1.7M-185.6 30.4h1.2M-171.3 36.5h1.1M29.2 83.7h2.2M27.7 25.9h2.1M-19.9 82.3h1.9M12.4 -13.3h1.1M-37.3 90.7h0.8M31.8 23.6h1.2M22.3 1.2h1.8M14.1 81.6h0.9M-25.7 124.3h1.2M45.5 59.2h1.2M-136.4 98.9h1.6M5.4 56.7h1.3M19.5 4.9h1.6M14.2 42.9h0.7M-107.6 97.0h1.8M-67.2 105.9h1.4M23.5 16.4h1.5M30.4 8.3h1.7M35.0 62.7h1.6M19.4 -1.0h1.7M-61.5 74.3h1.6M-164.3 48.2h0.9M26.8 31.2h1.9M-204.6 26.8h1.8M41.5 15.0h0.7M-158.9 72.5h1.2M26.5 100.1h0.9M-175.8 103.5h1.4M-85.3 136.7h1.2M-140.8 46.0h2.3M-199.7 42.8h1.9M22.0 65.3h1.5M-188.8 12.7h1.5M-102.0 82.3h1.4M23.9 37.2h1.8M17.1 94.4h2.2M30.6 11.4h1.2M-157.9 94.7h1.3M-88.9 98.7h1.7M5.9 76.3h0.8M-28.2 149.0h2.1M23.0 -9.7h1.2M-84.8 74.8h1.1M-81.9 99.9h1.3M8.7 56.3h0.9M38.1 35.4h1.9M-33.1 131.2h1.3M27.3 62.0h0.8M-62.5 114.2h0.8M25.0 102.1h1.8M-34.5 64.1h1.1M-20.4 124.7h1.7M-13.3 72.1h1.8M15.4 -9.5h1.6M-54.7 127.3h1.3M-214.0 5.1h1.7M-106.1 82.8h1.7M11.2 44.7h1.6M3.7 91.6h0.8M2.9 79.6h1.5M-7.9 77.6h2.0M29.0 31.7h0.7M-43.7 86.1h2.3M18.3 -2.5h0.8M-24.3 75.4h1.4M-44.6 126.0h1.5M-10.4 78.8h1.6M-139.8 75.1h2.2M22.7 19.0h2.0M19.0 -3.9h1.4M24.3 -7.6h1.1M35.2 6.9h1.7M-0.7 82.6h1.1M22.2 -6.5h1.0M-137.1 131.6h0.8M43.3 45.3h0.9M19.6 -1.3h2.3M-83.0 102.4h1.0M43.8 58.9h0.9M-38.0 106.0h1.2M34.2 39.4h0.8M-179.3 -1.8h2.3M-17.2 69.6h2.0M20.7 -8.9h1.3M-111.2 67.9h1.3M-198.5 18.5h1.0M35.4 19.0h1.1M30.1 31.4h1.4M-192.7 69.6h2.0M-176.8 18.1h1.6M26.3 -3.2h1.9M-196.2 115.3h2.2M-122.4 79.8h2.1M-171.2 84.4h0.7M-155.5 118.9h1.4M11.2 71.1h1.0M-134.0 95.0h1.3M-5.0 81.8h0.6M-120.0 99.1h1.1M-114.6 81.5h1.2M-84.0 102.4h0.7M-78.1 137.9h2.2M-12.5 93.1h2.2M-4.7 86.9h1.8M-223.4 16.1h1.6M30.4 60.1h1.7M19.9 -5.1h1.8M-84.2 112.6h1.1M-172.8 38.3h1.7M30.3 54.1h2.2M20.2 -6.3h2.0M27.5 13.1h2.1M-192.9 73.6h1.3M-139.0 78.2h1.6M-17.9 95.5h2.2M-171.9 44.0h0.9M14.6 78.9h2.0M27.5 39.1h1.6M-173.7 67.2h2.3M-185.5 43.2h1.3M-24.7 83.9h1.0M14.6 50.1h2.1M37.1 21.2h2.1M-49.0 94.1h0.9M3.5 77.7h0.9M-124.3 95.1h1.5M-62.1 159.1h1.1M15.2 49.9h0.6M-30.3 68.0h0.6M-98.1 100.5h1.8M-62.5 115.3h0.7M24.5 -9.6h0.8M19.0 -1.5h1.2M21.0 33.1h1.2M-155.6 107.6h1.6M15.9 -9.7h2.1M-173.5 107.6h0.7M14.2 47.0h1.6M-14.1 95.7h1.4M-181.5 49.2h2.3M-86.6 123.3h1.2M-56.0 104.6h1.3M20.5 0.7h2.0M-113.3 103.0h1.9M17.8 -6.6h0.7M-49.7 126.8h2.0M34.7 26.9h1.3M-27.2 131.7h1.7M-172.7 128.9h0.6M-92.9 79.8h0.8M6.3 78.8h1.8M-177.6 120.1h2.0M20.1 12.2h2.1M34.8 -4.3h1.7M35.4 9.2h0.7M11.3 132.9h2.1M21.9 23.8h1.5M-68.9 136.4h2.2M10.1 49.6h1.8M-31.9 111.8h1.7M-128.5 78.3h0.8M-120.4 56.1h1.1M-100.2 92.2h1.1M-130.1 46.3h2.1M28.1 51.3h1.3M-5.9 64.2h0.7M31.0 -2.8h0.7M25.6 6.0h1.5M5.5 64.7h1.0M43.1 24.3h1.2M19.5 4.6h0.8M-217.6 0.0h1.7M-111.1 125.8h1.2M32.1 22.2h1.1M-12.8 89.5h0.6M6.6 57.1h2.2M-82.3 77.8h1.9M-71.4 69.6h1.6M-71.0 126.5h1.9M35.5 54.8h2.1M-85.4 100.3h2.0M-120.6 78.7h1.8M23.5 -0.2h1.2M-61.8 88.1h1.4M-112.6 102.9h2.2M-12.3 60.6h1.4M-71.9 120.3h0.9M46.2 35.7h1.2M32.1 56.9h1.0M21.0 -2.9h0.8M6.9 123.3h1.0M33.4 8.8h2.2M-78.7 140.8h0.8M-114.7 136.3h1.7M-103.3 86.9h0.7M-30.4 104.1h1.8M-122.8 118.5h2.0M-59.1 120.2h2.2M-25.2 75.1h1.0M10.3 74.5h2.0M34.2 23.0h1.4M-36.8 105.2h1.5M5.7 113.7h2.3M-184.3 21.0h0.8M-177.7 103.2h1.8M-111.0 73.3h1.3M9.6 84.6h0.7M-82.6 166.1h2.1M-151.4 95.8h2.2M27.4 19.5h1.7M35.1 22.5h1.6M35.1 3.3h1.3M-221.1 53.4h1.3M-78.2 107.4h1.4M-3.0 121.1h1.5M-184.8 21.7h1.0M17.9 -2.2h1.8"/>
+</g>
+<path id="spark" d="M0 -1Q.05 -.07 .92 0Q.05 .07 0 1Q-.05 .07 -.92 0Q-.05 -.07 0 -1"/>
+</defs>
+<g transform="translate(687 160) rotate(-17) scale(1 .51)">
+<circle r="210" fill="url(#amber)" opacity=".25"/>
+<circle r="97" fill="url(#amber)" opacity=".5"/>
+<circle r="46" fill="url(#core)"/>
+<circle r="14" fill="url(#core)"/>
+<g class="orbit">
+<use xlink:href="#arm" transform="rotate(0)"/>
+<use xlink:href="#arm" transform="rotate(72)"/>
+<use xlink:href="#arm" transform="rotate(144)"/>
+<use xlink:href="#arm" transform="rotate(216)"/>
+<use xlink:href="#arm" transform="rotate(288)"/>
+</g></g>
+<g transform="translate(765.0 90.0)" class="slow">
+<title>sdu-touying-simpl · 24 stars</title>
+<circle r="20.5" fill="url(#amber)"/>
+<use xlink:href="#spark" transform="scale(11.9)" fill="#fff6d6"/>
+<circle r="2.0" fill="#fff"/>
+</g>
+<g transform="translate(567.0 180.0)" class="pulse">
+<title>raspi-car · 21 stars</title>
+<circle r="19.4" fill="url(#amber)"/>
+<use xlink:href="#spark" transform="scale(11.3)" fill="#fff6d6"/>
+<circle r="2.0" fill="#fff"/>
+</g>
+<g transform="translate(776.0 203.0)" class="slow">
+<title>SDU-QD-Electricity-Query-Script · 21 stars</title>
+<circle r="19.4" fill="url(#amber)"/>
+<use xlink:href="#spark" transform="scale(11.3)" fill="#fff6d6"/>
+<circle r="2.0" fill="#fff"/>
+</g>
+<g transform="translate(632.0 121.0)" class="pulse">
+<title>RecLoop · 12 stars</title>
+<circle r="15.8" fill="url(#amber)"/>
+<use xlink:href="#spark" transform="scale(9.2)" fill="#fff6d6"/>
+<circle r="1.8" fill="#fff"/>
+</g>
+<g transform="translate(619.4 170.7)" class="slow">
+<title>agentic-interview · 9 stars</title>
+<circle r="14.3" fill="url(#ice)"/>
+<use xlink:href="#spark" transform="scale(8.3)" fill="#d3ebff"/>
+<circle r="1.7" fill="#fff"/>
+</g>
+<g transform="translate(749.5 123.7)" class="pulse">
+<title>QT-Latex-Editor · 9 stars</title>
+<circle r="14.3" fill="url(#ice)"/>
+<use xlink:href="#spark" transform="scale(8.3)" fill="#d3ebff"/>
+<circle r="1.7" fill="#fff"/>
+</g>
+<g transform="translate(666.3 205.1)" class="slow">
+<title>sdu-exp-report · 9 stars</title>
+<circle r="14.3" fill="url(#ice)"/>
+<use xlink:href="#spark" transform="scale(8.3)" fill="#d3ebff"/>
+<circle r="1.7" fill="#fff"/>
+</g>
+<g transform="translate(678.6 118.2)" class="pulse">
+<title>auto-invoice · 7 stars</title>
+<circle r="13.1" fill="url(#ice)"/>
+<use xlink:href="#spark" transform="scale(7.6)" fill="#d3ebff"/>
+<circle r="1.6" fill="#fff"/>
+</g>
+<g transform="translate(771.8 154.9)" class="slow">
+<title>sdu-acm-qd · 7 stars</title>
+<circle r="13.1" fill="url(#ice)"/>
+<use xlink:href="#spark" transform="scale(7.6)" fill="#d3ebff"/>
+<circle r="1.6" fill="#fff"/>
+</g>
+<g transform="translate(598.5 201.1)" class="pulse">
+<title>vue-homework-project · 7 stars</title>
+<circle r="13.1" fill="url(#ice)"/>
+<use xlink:href="#spark" transform="scale(7.6)" fill="#d3ebff"/>
+<circle r="1.6" fill="#fff"/>
+</g>
+<g transform="translate(729.9 101.6)" class="slow">
+<title>blog · 6 stars</title>
+<circle r="12.5" fill="url(#ice)"/>
+<use xlink:href="#spark" transform="scale(7.3)" fill="#d3ebff"/>
+<circle r="1.6" fill="#fff"/>
+</g>
+<g transform="translate(718.8 204.9)" class="pulse">
+<title>Program-Design-Homework · 6 stars</title>
+<circle r="12.5" fill="url(#ice)"/>
+<use xlink:href="#spark" transform="scale(7.3)" fill="#d3ebff"/>
+<circle r="1.6" fill="#fff"/>
+</g>
+<g transform="translate(590.2 155.0)" class="slow">
+<title>Program-Design-Homework-Server · 5 stars</title>
+<circle r="11.8" fill="url(#ice)"/>
+<use xlink:href="#spark" transform="scale(6.8)" fill="#d3ebff"/>
+<circle r="1.5" fill="#fff"/>
+</g>
+<g transform="translate(801.7 118.3)" class="pulse">
+<title>competitive-programming-library · 4 stars</title>
+<circle r="11.0" fill="url(#ice)"/>
+<use xlink:href="#spark" transform="scale(6.4)" fill="#d3ebff"/>
+<circle r="1.5" fill="#fff"/>
+</g>
+<g transform="translate(703.1 92.7)" class="slow">
+<title>QT-Latex-Editor-Server · 4 stars</title>
+<circle r="11.0" fill="url(#ice)"/>
+<use xlink:href="#spark" transform="scale(6.4)" fill="#d3ebff"/>
+<circle r="1.5" fill="#fff"/>
+</g>
+<g transform="translate(812.6 141.9)" class="pulse">
+<title>Dregen-Yor · 3 stars</title>
+<circle r="10.1" fill="url(#ice)"/>
+<use xlink:href="#spark" transform="scale(5.9)" fill="#d3ebff"/>
+<circle r="1.4" fill="#fff"/>
+</g>
+<g transform="translate(789.1 179.3)" class="slow">
+<title>1503bot · 2 stars</title>
+<circle r="9.1" fill="url(#ice)"/>
+<use xlink:href="#spark" transform="scale(5.3)" fill="#d3ebff"/>
+<circle r="1.4" fill="#fff"/>
+</g>
+<g transform="translate(674.3 91.2)" class="pulse">
+<title>Computer-Organization · 2 stars</title>
+<circle r="9.1" fill="url(#ice)"/>
+<use xlink:href="#spark" transform="scale(5.3)" fill="#d3ebff"/>
+<circle r="1.4" fill="#fff"/>
+</g>
+<g transform="translate(819.9 97.4)" class="slow">
+<title>dotfiles · 2 stars</title>
+<circle r="9.1" fill="url(#ice)"/>
+<use xlink:href="#spark" transform="scale(5.3)" fill="#d3ebff"/>
+<circle r="1.4" fill="#fff"/>
+</g>
+<g transform="translate(548.0 223.9)" class="pulse">
+<title>xv6-labs-2024-solution · 2 stars</title>
+<circle r="9.1" fill="url(#ice)"/>
+<use xlink:href="#spark" transform="scale(5.3)" fill="#d3ebff"/>
+<circle r="1.4" fill="#fff"/>
+</g>
+<g transform="translate(587.6 122.8)" class="slow">
+<title>Dregen-Yor.github.io · 1 stars</title>
+<circle r="7.7" fill="url(#ice)"/>
+<use xlink:href="#spark" transform="scale(4.5)" fill="#d3ebff"/>
+<circle r="1.3" fill="#fff"/>
+</g>
+<g transform="translate(846.2 131.4)" class="pulse">
+<title>sdunetd-rs · 1 stars</title>
+<circle r="7.7" fill="url(#ice)"/>
+<use xlink:href="#spark" transform="scale(4.5)" fill="#d3ebff"/>
+<circle r="1.3" fill="#fff"/>
+</g>
+<g transform="translate(522.8 187.9)" class="slow">
+<title>travel-guide · 1 stars</title>
+<circle r="7.7" fill="url(#ice)"/>
+<use xlink:href="#spark" transform="scale(4.5)" fill="#d3ebff"/>
+<circle r="1.3" fill="#fff"/>
+</g>
+<g transform="translate(854.8 99.6)" class="pulse">
+<title>Agentic-Daily-Paper-Assistant · 0 stars</title>
+<circle r="4.5" fill="url(#ice)"/>
+<use xlink:href="#spark" transform="scale(2.6)" fill="#d3ebff"/>
+<circle r="1.1" fill="#fff"/>
+</g>
+<g transform="translate(513.3 220.8)" class="slow">
+<title>AMD-Hackathon · 0 stars</title>
+<circle r="4.5" fill="url(#ice)"/>
+<use xlink:href="#spark" transform="scale(2.6)" fill="#d3ebff"/>
+<circle r="1.1" fill="#fff"/>
+</g>
+<g transform="translate(546.3 134.8)" class="pulse">
+<title>esp32-s3-sdu-dorm-monitor · 0 stars</title>
+<circle r="4.5" fill="url(#ice)"/>
+<use xlink:href="#spark" transform="scale(2.6)" fill="#d3ebff"/>
+<circle r="1.1" fill="#fff"/>
+</g>
+<g transform="translate(829.6 187.9)" class="slow">
+<title>JNerf · 0 stars</title>
+<circle r="4.5" fill="url(#ice)"/>
+<use xlink:href="#spark" transform="scale(2.6)" fill="#d3ebff"/>
+<circle r="1.1" fill="#fff"/>
+</g>
+<g transform="translate(600.5 91.8)" class="pulse">
+<title>jyx-jzy · 0 stars</title>
+<circle r="4.5" fill="url(#ice)"/>
+<use xlink:href="#spark" transform="scale(2.6)" fill="#d3ebff"/>
+<circle r="1.1" fill="#fff"/>
+</g>
+<g transform="translate(870.3 74.4)" class="slow">
+<title>PaperMind · 0 stars</title>
+<circle r="4.5" fill="url(#ice)"/>
+<use xlink:href="#spark" transform="scale(2.6)" fill="#d3ebff"/>
+<circle r="1.1" fill="#fff"/>
+</g>
+<path d="M765 90L795 52H909" stroke="#cdad85" fill="none"/>
+<text x="909" y="43" font-size="16" text-anchor="end" class="label">sdu-touying-simpl</text>
+<path d="M567 180L534 229H461" stroke="#cdad85" fill="none"/>
+<text x="360" y="248" font-size="16" text-anchor="start" class="label">raspi-car</text>
+<path d="M776 203L803 239H910" stroke="#cdad85" fill="none"/>
+<text x="908" y="259" font-size="16" text-anchor="end" class="label">SDU-QD-Electricity…</text>
+<path d="M632 121L609 72H535" stroke="#cdad85" fill="none"/>
+<text x="534" y="63" font-size="16" text-anchor="start" class="label">RecLoop</text>
+<text x="39" y="49" font-size="28" text-anchor="start" class="value gold">Dregen-Yor</text>
+<text x="39" y="115" font-size="53" text-anchor="start" class="value">412</text>
+<text x="39" y="145" font-size="18" text-anchor="start" class="">Commits</text>
+<text x="218" y="115" font-size="53" text-anchor="start" class="value">165</text>
+<text x="218" y="145" font-size="18" text-anchor="start" class="">Stars</text>
+<text x="39" y="222" font-size="53" text-anchor="start" class="value">29</text>
+<text x="39" y="252" font-size="18" text-anchor="start" class="">Pull requests</text>
+<text x="218" y="222" font-size="53" text-anchor="start" class="value">24</text>
+<text x="218" y="252" font-size="18" text-anchor="start" class="">Issues</text>
+<text x="40" y="302" font-size="17" text-anchor="start" class="gold">56 active days in 2026</text>
+<text x="911" y="302" font-size="15" text-anchor="end" class="">29 public repos  /  one star per repo</text>
+
+</svg>
