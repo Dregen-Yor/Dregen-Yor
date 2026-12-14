@@ -12,11 +12,11 @@ Hi, I’m **Gengxin Sun (孙更欣)**. I study Computer Science and Technology a
 
 ### `~/` Research
 
-**[Do Generative Recommenders Deepen the Information Cocoon? A Closed-Loop Simulation with LLM-powered User Simulators](https://arxiv.org/abs/2606.17707)**<br>
-Jiyuan Yang, **Gengxin Sun**, Mengqi Zhang, Lingjie Wang, Yuanzi Li, Hongxi Cui, Xin Xin, Pengjie Ren<br>
-*arXiv preprint, 2026* &nbsp; · &nbsp; [RecLoop source code](https://github.com/Dregen-Yor/RecLoop)
+- **[Do Generative Recommenders Deepen the Information Cocoon? A Closed-Loop Simulation with LLM-powered User Simulators](https://arxiv.org/abs/2606.17707)**<br>
+  Jiyuan Yang, **Gengxin Sun**, Mengqi Zhang, Lingjie Wang, Yuanzi Li, Hongxi Cui, Xin Xin, Pengjie Ren<br>
+  *arXiv preprint, 2026* &nbsp; · &nbsp; [RecLoop source code](https://github.com/Dregen-Yor/RecLoop)
 
-We built RecLoop to study how recommendations change over 15 rounds of simulated user feedback. Generative recommenders generally showed users a wider variety of items than traditional models did.
+  We built RecLoop to study how recommendations change over 15 rounds of simulated user feedback. Generative recommenders generally showed users a wider variety of items than traditional models did.
 
 ### `~/` Competitive programming
 
