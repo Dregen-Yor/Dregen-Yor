@@ -16,7 +16,11 @@
   @keyframes drift { to {transform:rotate(360deg)} }
   @keyframes glide { to {stroke-dashoffset:-1000} }
 </style>
-<rect width="960" height="260" fill="#070b12"/>
+<defs>
+  <clipPath id="card"><rect width="960" height="260" rx="10"/></clipPath>
+</defs>
+<g clip-path="url(#card)">
+<rect width="960" height="260" rx="10" fill="#070b12"/>
 <defs>
 <linearGradient id="copper" x2="0" y2="1">
   <stop stop-color="#edbd80"/><stop offset="1" stop-color="#131c27"/>
@@ -70,4 +74,6 @@
 <text x="912" y="83" font-size="19" text-anchor="middle" class="value">2</text>
 <text x="912" y="236" font-size="19" text-anchor="middle" class="">Dec 14</text>
 
+</g>
+<rect x="0.5" y="0.5" width="959" height="259" rx="10" fill="none" stroke="#1c2636"/>
 </svg>

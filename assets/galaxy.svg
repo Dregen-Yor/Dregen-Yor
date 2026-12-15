@@ -16,7 +16,11 @@
   @keyframes drift { to {transform:rotate(360deg)} }
   @keyframes glide { to {stroke-dashoffset:-1000} }
 </style>
-<rect width="960" height="330" fill="#070b12"/>
+<defs>
+  <clipPath id="card"><rect width="960" height="330" rx="10"/></clipPath>
+</defs>
+<g clip-path="url(#card)">
+<rect width="960" height="330" rx="10" fill="#070b12"/>
 <defs><radialGradient id="amber"><stop stop-color="#ffac5f"/><stop offset="1" stop-color="#ffac5f" stop-opacity="0"/></radialGradient>
 <radialGradient id="ice"><stop stop-color="#92badf"/><stop offset="1" stop-color="#92badf" stop-opacity="0"/></radialGradient>
 <radialGradient id="core"><stop stop-color="#fff1be"/><stop offset="1" stop-color="#fff1be" stop-opacity="0"/></radialGradient>
@@ -31,8 +35,8 @@
 <g transform="translate(687 160) rotate(-17) scale(1 .51)">
 <circle r="210" fill="url(#amber)" opacity=".25"/>
 <circle r="97" fill="url(#amber)" opacity=".5"/>
-<circle r="46" fill="url(#core)"/>
-<circle r="14" fill="url(#core)"/>
+<circle r="46" fill="url(#core)" opacity="1"/>
+<circle r="14" fill="url(#core)" opacity="1"/>
 <g class="orbit">
 <use xlink:href="#arm" transform="rotate(0)"/>
 <use xlink:href="#arm" transform="rotate(72)"/>
@@ -234,4 +238,6 @@
 <text x="40" y="302" font-size="20" text-anchor="start" class="gold">56 active days in 2026</text>
 <text x="911" y="302" font-size="19" text-anchor="end" class="">29 public repos  /  one star per repo</text>
 
+</g>
+<rect x="0.5" y="0.5" width="959" height="329" rx="10" fill="none" stroke="#1c2636"/>
 </svg>
